@@ -33,7 +33,8 @@
 
 ## 📚 Currently learning
 
-C# • .NET • ASP.NET Core • Databases • OOP
+* SQL and PostgreSQL
+* C# • .NET • ASP.NET Core • Databases • OOP
 
 ---
 
