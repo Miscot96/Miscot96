@@ -2,7 +2,8 @@
 
 ## 🚀 About me
 
-* 💻 Learning **C# and .NET** through real projects
+* 💻 SQL and PostgreSQL
+* 💻 Learning **C# and .NET**
 * 🎮 Exploring Unity (2D game in progress)
 * 🐍 Background in Python
 
